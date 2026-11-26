@@ -1,0 +1,15 @@
+49735fac89e436a07a73d43006ad95f5ad81574721520f69b03d5f21e193db88  ./.gitignore
+f4e5d5ecdef3c9100a7a70e78b3995f775c80ed8e8d5edb7ac35d19365cca962  ./LICENSE
+5c9511939e1c09cc3d39db09f1fc1e0687335f969f29b5db80f903ef6df74e4b  ./README.md
+3b24744687c58eef16763a718180e8fdf5cc31407237085e5292346e1dc3a2ab  ./nuget_fake_assessment_check.ps1
+8a6a416ea673fd8d174f65e6df87feb3b44f65e8f262750b20e1c07f28e8e9cf  ./nuget_fake_assessment_check.py
+41912643261cdcf8e60548fdad20ea4ac5365562cc6e95e88c7fd3cecb17deb1  ./tests/fixtures/logs/proxy.log
+76a716b74d79b428e8728a8073ae3de79cbaf9ca34119384848682c9b88fbb94  ./tests/fixtures/src/WinUI3_Home_Assessment/README.md
+723c9c644716bf9a742d53ad0bce9cd1fe457f383088931e89df66446475f4a6  ./tests/fixtures/src/proj1/App.csproj
+8f884a064df59269499ee14b40e0fb62330a0f15ca828ca78642b356c520538f  ./tests/fixtures/src/proj2/App.csproj
+d5fff2099d40d5214a155edc8b82fba5ee8b5f1c03bc5b48198510391bdb3cb9  ./tests/fixtures/src/proj2/Styled.cs
+f415ebd626f1c343c244d8df71ccb85b15c4e4d6fa729c5c3b5b580bce7f4211  ./tests/fixtures/src/proj3/package.json
+28f24bc6c603d1417750a102ccd0185eeafcc1d29e0c0325310556c32c435a05  ./tests/fixtures/users/dev1/AppData/Local/osk/OskSupport.dll
+791334e5746fbaba81284d3c73c1b784927b85b4d41789ff6d3d7eb620c48590  ./tests/fixtures/users/dev1/AppData/Local/osk/osk.exe
+73cb3858a687a8494ca3323053016282f3dad39d42cf62ca4e79dda2aac7d9ac  ./tests/fixtures/users/dev2/.nuget/packages/winui.button/1.0.0/WinUI.Button.dll
+73cb3858a687a8494ca3323053016282f3dad39d42cf62ca4e79dda2aac7d9ac  ./tests/fixtures/users/dev3/.nuget/packages/newtonsoft.json/13.0.3/a.dll
